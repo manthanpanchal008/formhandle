@@ -7,6 +7,74 @@
     <title>Document</title>
 </head>
 <body>
-    <h1>HEllo</h1>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registration Form</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <form class="form" action="#">
+      <h2>Create Account</h2>
+
+      <div class="row">
+        <div class="input-group">
+          <label>First Name</label>
+          <input type="text" id="fname"/>
+          <span class="error" id="efname"></span>
+        </div>
+
+        <div class="input-group">
+          <label>Last Name</label>
+          <input type="text" id="lname" />
+          <span class="error" id="elname"></span>
+        </div>
+      </div>
+
+      <div class="input-group">
+        <label>Email</label>
+        <input type="text" id="email" />
+        <span class="error" id="eemail"></span>
+      </div>
+
+      <div class="row">
+        <div class="input-group">
+          <label>Password</label>
+          <input type="text" id="password" />
+          <span class="error" id="epassword"></span>
+        </div>
+
+        <div class="input-group">
+          <label>Confirm Password</label>
+          <input type="text" id="cpassword" />
+          <span class="error" id="ecpassword"></span>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="input-group">
+          <label>Mobile</label>
+          <input type="tel" id="mobile" />
+          <span class="error" id="emobile"></span>
+        </div>
+
+        <div class="input-group">
+          <label>Age</label>
+          <input type="number" id="age" />
+          <span class="error" id="eage"></span>
+        </div>
+      </div>
+
+      <button type="submit" onclick="return form_validation()">Register</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
 </body>
 </html>
